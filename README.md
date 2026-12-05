@@ -779,11 +779,11 @@ L2/L3 incident response
 I write about AI-assisted development, debugging LLM output, and troubleshooting methodology at **[aniksarkerakash.com/blog](https://aniksarkerakash.com/blog/)**, rendered and published by the writing engine and the CMS from *One domain, four builds*.
 
 <!-- BLOG-POST-LIST:START -->
+- [Is your $20 AI plan a subsidy? What the filings show, what a tenfold price would do, and what to use if you cannot pay](https://aniksarkerakash.com/blog/is-your-20-dollar-ai-plan-a-subsidy)
+- [Not broken, not safe to wait: RSA, post-quantum cryptography and what AI changed](https://aniksarkerakash.com/blog/not-broken-not-safe-to-wait)
 - [Misconfigured, or rushed? A month of outages, AI at both ends of the wire, and machines we cannot read](https://aniksarkerakash.com/blog/misconfigured-or-rushed)
 - [One stock ledger, built twice](https://aniksarkerakash.com/blog/one-stock-ledger-built-twice)
 - [Proving a fix without the printer](https://aniksarkerakash.com/blog/proving-a-fix-without-the-printer)
-- [Nobody nerfed the model. Somebody else answered](https://aniksarkerakash.com/blog/somebody-else-answered)
-- [Claude Opus 5.5 is 40% cheaper, if you stop prompting it like Opus 5](https://aniksarkerakash.com/blog/prompting-claude-opus-5-5)
 
 <!-- BLOG-POST-LIST:END -->
 
