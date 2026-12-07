@@ -1,30 +1,66 @@
-# Anik Sarker Akash
+<p align="center">
+  <a href="https://aniksarkerakash.com/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 960px)" srcset="https://raw.githubusercontent.com/aniksarakash/aniksarakash/main/assets/estate-phone-still.svg" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/aniksarakash/aniksarakash/main/assets/estate-still.svg" />
+      <source media="(max-width: 600px), (min-width: 768px) and (max-width: 960px)" srcset="https://raw.githubusercontent.com/aniksarakash/aniksarakash/main/assets/estate-phone.svg" />
+      <img src="./assets/estate.svg" width="100%" alt="Anik Sarker Akash, System Engineer. Opens aniksarkerakash.com. A paper model of a laptop, servers, network and printer, where red faults clear to blue one by one." />
+    </picture>
+  </a>
+</p>
 
-**System Engineer in Dhaka, Bangladesh.** L2 IT support and endpoints, automation, and managed print.
+### Anik Sarker Akash, System Engineer in Dhaka, Bangladesh
 
-I work at Smart Printing Solutions, a Ricoh partner, where I support servers, networks and print platforms for more than 30 enterprise clients. I am also the designated backup L2 support engineer for Reckitt Bangladesh.
+L2 IT support and endpoints, automation, and managed print.
 
-[aniksarkerakash.com](https://aniksarkerakash.com/) · [LinkedIn](https://linkedin.com/in/aniksarkerakash) · [info@aniksarkerakash.com](mailto:info@aniksarkerakash.com)
+[info@aniksarkerakash.com](mailto:info@aniksarkerakash.com) · [LinkedIn](https://linkedin.com/in/aniksarkerakash) · [aniksarkerakash.com](https://aniksarkerakash.com/)
 
-## Tools you can read
-
-| Tool | What it does | Language |
-| :--- | :--- | :--- |
-| [VMFS Recovery](https://github.com/aniksarakash/VMFS-Recovery) | Gets VMware virtual machines back from a bare VMFS6 datastore drive, on Windows | PowerShell |
-| [Scan Folder ACL Guardian](https://github.com/aniksarakash/scan-folder-acl-guardian) | Keeps each user's scan folder readable by its owner only | PowerShell |
-| [MyQ Mono Job Redirect](https://github.com/aniksarakash/MyQ-Mono-Job-Redirect) | Keeps black and white jobs off colour printers, on the print server | PHP |
-| [StorageBench](https://github.com/aniksarakash/DriveTester) | Checks a drive you do not trust: what it really is, its health, its speed, and a write and read-back test | PowerShell |
-
-Most of my work is for my employer, so its source is private. One example is Print Package Studio: a printer driver goes in, and a signed, silent installer for Intune, GPO or SCCM comes out (Python, 293 passing tests). The [portfolio](https://aniksarkerakash.com/#projects) shows it as a working model.
-
-## What I work with
+Since August 2024 I have worked at **Smart Printing Solutions**, a Ricoh partner, where I support servers, networks and print platforms for more than 30 enterprise clients. I am also the designated backup L2 support engineer for **Reckitt Bangladesh**.
 
 - **Support:** ServiceNow, ITIL practice, Microsoft Intune, Entra ID, Active Directory, Microsoft 365
 - **Systems:** Windows Server, VMware ESXi, Azure, networks, backup and recovery
 - **Print:** YSoft SafeQ, MyQ X, PaperCut, Ricoh RSI
 - **Automation:** PowerShell, Python, PHP, C#, SQL
 
-## Writing
+<details>
+<summary><b>The support work in detail</b></summary>
+
+**For Reckitt Bangladesh, since January 2025, through Smart Printing Solutions**
+
+- On-site cover while the primary engineer is on leave and during major incidents.
+- Incidents and service requests in ServiceNow, under ITIL practice and within SLA.
+- Entra ID and Active Directory accounts and groups, Intune enrolment and compliance.
+- Service restored after access point failures, internet outages and service-down events, with root cause analysis.
+
+**For enterprise clients, remote and on site**
+
+- L2 incidents on Windows Server, VMware ESXi, LAN/WAN, VPN and managed print.
+- Led containment, recovery and stakeholder communication for a ransomware incident at a client site, through to full service restoration.
+- Technical liaison between clients and Ricoh, YSoft, MyQ and PaperCut, through to resolution.
+- Managed print rollouts, server and VM builds, network equipment installation, Windows Server hardening.
+
+</details>
+
+## Tools you can read
+
+<p align="center">
+  <a href="https://github.com/aniksarakash/VMFS-Recovery"><img src="./assets/tool-vmfs-recovery.svg" width="49%" alt="VMFS Recovery, PowerShell. Three virtual machines rising out of a bare drive." /></a>
+  <a href="https://github.com/aniksarakash/scan-folder-acl-guardian"><img src="./assets/tool-acl-guardian.svg" width="49%" alt="Scan Folder ACL Guardian, PowerShell. A row of folders, with the owner's folder raised and sealed." /></a>
+  <a href="https://github.com/aniksarakash/MyQ-Mono-Job-Redirect"><img src="./assets/tool-mono-redirect.svg" width="49%" alt="MyQ Mono Job Redirect, PHP. A black and white page routed from a colour printer to a mono printer." /></a>
+  <a href="https://github.com/aniksarakash/DriveTester"><img src="./assets/tool-storagebench.svg" width="49%" alt="StorageBench, PowerShell. A drive held in a measuring jig, with the checks identity, health, speed and read-back." /></a>
+</p>
+
+- [VMFS Recovery](https://github.com/aniksarakash/VMFS-Recovery) (PowerShell) gets VMware virtual machines back from a bare VMFS6 datastore drive, on Windows.
+- [Scan Folder ACL Guardian](https://github.com/aniksarakash/scan-folder-acl-guardian) (PowerShell) keeps each user's scan folder readable by its owner only.
+- [MyQ Mono Job Redirect](https://github.com/aniksarakash/MyQ-Mono-Job-Redirect) (PHP) keeps black and white jobs off colour printers, on the print server.
+- [StorageBench](https://github.com/aniksarakash/DriveTester) (PowerShell, in the DriveTester repository) checks a drive you do not trust: what it really is, its health, its speed, and a write and read-back test.
+
+Most of my work is for my employer, so its source is private. One example is **Print Package Studio**: a printer driver goes in, and a signed, silent installer for Intune, GPO or SCCM comes out (Python, 293 passing tests). The [portfolio](https://aniksarkerakash.com/#projects) shows it as a working model.
+
+**Side experiments in the browser:** [Quantum Horizon](https://aniksarkerakash.com/lab/quantum) · [Wind Chimes](https://aniksarkerakash.com/lab/chimes) · [Steering Console](https://aniksarkerakash.com/lab/steering) · [Prompt Compiler](https://aniksarkerakash.com/lab/prompt)
+
+<details>
+<summary><b>Latest writing</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
 - [Running AI on your own computer buys control, not savings: what runs, how fast, and what it costs in taka](https://aniksarkerakash.com/blog/running-ai-on-your-own-computer)
@@ -34,3 +70,15 @@ Most of my work is for my employer, so its source is private. One example is Pri
 - [One stock ledger, built twice](https://aniksarkerakash.com/blog/one-stock-ledger-built-twice)
 
 <!-- BLOG-POST-LIST:END -->
+
+</details>
+
+<details>
+<summary><b>Education, certificates and languages</b></summary>
+
+- B.Tech, Computer Science and Engineering, MNNIT Allahabad, India, 2023
+- Google Professional Certificates: IT Support, IT Automation with Python, Project Management, Data Analytics, UX Design
+- Enterprise Security, Bertelsmann (Udacity), 2024
+- English (IELTS Academic 7.0, CEFR C1), Bengali (native), Hindi (fluent)
+
+</details>
