@@ -43,7 +43,7 @@ Since August 2024 I have worked at **Smart Printing Solutions**, a Ricoh partner
 **Systems and automation**
 
 - Recovered every virtual machine after a UPS failure corrupted a VMware ESXi datastore, using drive-level recovery, host repair and backups.
-- Automated twice-daily backup and sync to OneDrive for Business with PowerShell: SQL Server, network shares and SFTP servers, with automatic clean-up.
+- Built a scheduled PowerShell job that collects SQL Server, file share and SFTP backups into OneDrive for Business.
 
 </details>
 
