@@ -40,6 +40,11 @@ Since August 2024 I have worked at **Smart Printing Solutions**, a Ricoh partner
 - Technical liaison between clients and Ricoh, YSoft, MyQ and PaperCut, through to resolution.
 - Managed print rollouts, server and VM builds, network equipment installation, Windows Server hardening.
 
+**Systems and automation**
+
+- Recovered every virtual machine after a UPS failure corrupted a VMware ESXi datastore, using drive-level recovery, host repair and backups.
+- Automated twice-daily backup and sync to OneDrive for Business with PowerShell: SQL Server, network shares and SFTP servers, with automatic clean-up.
+
 </details>
 
 ## Tools you can read
