@@ -21,6 +21,7 @@ Since August 2024 I have worked at **Smart Printing Solutions**, a Ricoh partner
 - **Systems:** Windows Server, VMware ESXi, Azure, networks, backup and recovery
 - **Print:** YSoft SafeQ, MyQ X, PaperCut, Ricoh RSI
 - **Automation:** PowerShell, Python, PHP, C#, SQL
+- **AI tools:** Claude Code, Codex, Cursor, GitHub Copilot, local LLMs (Ollama, LM Studio)
 
 <details>
 <summary><b>The support work in detail</b></summary>
@@ -57,7 +58,19 @@ Since August 2024 I have worked at **Smart Printing Solutions**, a Ricoh partner
 
 Most of my work is for my employer, so its source is private. One example is **Print Package Studio**: a printer driver goes in, and a signed, silent installer for Intune, GPO or SCCM comes out (Python, 293 passing tests). The [portfolio](https://aniksarkerakash.com/#projects) shows it as a working model.
 
-**Side experiments in the browser:** [Quantum Horizon](https://aniksarkerakash.com/lab/quantum) · [Wind Chimes](https://aniksarkerakash.com/lab/chimes) · [Steering Console](https://aniksarkerakash.com/lab/steering) · [Prompt Compiler](https://aniksarkerakash.com/lab/prompt)
+## Building with AI
+
+<p align="center">
+  <a href="https://aniksarkerakash.com/lab/prompt"><img src="./assets/ai-agents.svg" width="49%" alt="Building with AI, Claude Code and Codex. A written spec goes to a laptop running a coding agent, and a checked, sealed package comes out. Opens the Prompt Compiler." /></a>
+  <a href="https://aniksarkerakash.com/blog/running-ai-on-your-own-computer"><img src="./assets/ai-local.svg" width="49%" alt="Testing local models, Ollama and LM Studio. A computer with a language model inside and its network cable unplugged. Opens the guide to local AI." /></a>
+</p>
+
+- **Rapid development:** I build with coding agents every day, including Claude Code and Codex. Work starts from a written spec, and tests decide what ships.
+- **Local models:** I deploy and test local LLMs with Ollama and LM Studio, for work that should stay private. My [guide to local AI](https://aniksarkerakash.com/blog/running-ai-on-your-own-computer) covers what runs, how fast, and what it costs.
+- **Teaching:** I have mentored more than 15 colleagues on AI coding tools.
+- **Try it:** the [Prompt Compiler](https://aniksarkerakash.com/lab/prompt) turns a rough request into a structured prompt, in the browser.
+
+**Side experiments in the browser:** [Quantum Horizon](https://aniksarkerakash.com/lab/quantum) · [Wind Chimes](https://aniksarkerakash.com/lab/chimes) · [Steering Console](https://aniksarkerakash.com/lab/steering)
 
 <details>
 <summary><b>Latest writing</b></summary>
