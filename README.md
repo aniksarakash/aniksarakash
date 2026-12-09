@@ -81,11 +81,11 @@ Most of my work is for my employer, so its source is private. One example is **P
 <summary><b>Latest writing</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
+- [The datastore was gone, the VMs were not: power cuts, consumer SSDs and VMware](https://aniksarkerakash.com/blog/power-cut-consumer-ssd-vmware)
 - [Running AI on your own computer buys control, not savings: what runs, how fast, and what it costs in taka](https://aniksarkerakash.com/blog/running-ai-on-your-own-computer)
 - [Is your $20 AI plan a subsidy? What the filings show, what a tenfold price would do, and what to use if you cannot pay](https://aniksarkerakash.com/blog/is-your-20-dollar-ai-plan-a-subsidy)
 - [Not broken, not safe to wait: RSA, post-quantum cryptography and what AI changed](https://aniksarkerakash.com/blog/not-broken-not-safe-to-wait)
 - [Misconfigured, or rushed? A month of outages, AI at both ends of the wire, and machines we cannot read](https://aniksarkerakash.com/blog/misconfigured-or-rushed)
-- [One stock ledger, built twice](https://aniksarkerakash.com/blog/one-stock-ledger-built-twice)
 
 <!-- BLOG-POST-LIST:END -->
 
