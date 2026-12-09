@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img"
-     aria-label="GitHub contribution activity for aniksarakash: 453 contributions in the last 35 days, a current streak of 2 days, a longest streak of 12 days, and 134 active days in the last 12 months.">
+     aria-label="GitHub contribution activity for aniksarakash: 511 contributions in the last 35 days, a current streak of 3 days, a longest streak of 12 days, and 135 active days in the last 12 months.">
   <title>Contribution activity for aniksarakash</title>
   <defs>
     <linearGradient id="activity-surface" x1="0" y1="0" x2="1" y2="1">
@@ -24,50 +24,50 @@
   <rect width="1000" height="300" rx="16" fill="url(#activity-surface)"/>
   <rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="none" stroke="#f3eee4" stroke-opacity="0.10"/>
   <text class="fs" x="34" y="44" font-size="19" font-weight="700" fill="#f3eee4">Contribution pulse</text>
-  <text class="fm" x="966" y="44" font-size="11" fill="#6f6a85" text-anchor="end">updated 2026-12-08 · private activity included</text>
+  <text class="fm" x="966" y="44" font-size="11" fill="#6f6a85" text-anchor="end">updated 2026-12-09 · private activity included</text>
   <path d="M34 62 H 966" stroke="url(#activity-rule)" stroke-width="1.5" stroke-opacity="0.6"/>
 
-  <text class="fs" x="58" y="78" font-size="13" font-weight="600" fill="#f3eee4">Last 35 days · 453 contributions</text>
+  <text class="fs" x="58" y="78" font-size="13" font-weight="600" fill="#f3eee4">Last 35 days · 511 contributions</text>
   <path d="M58 88.0 H698" stroke="#2a2a3a" stroke-dasharray="3 5"/>
   <text class="fm" x="46" y="92.0" font-size="10" fill="#6f6a85" text-anchor="end">70</text>
   <path d="M58 164.0 H698" stroke="#2a2a3a" stroke-dasharray="3 5"/>
   <text class="fm" x="46" y="168.0" font-size="10" fill="#6f6a85" text-anchor="end">35</text>
   <path d="M58 240.0 H698" stroke="#2a2a3a" stroke-dasharray="3 5"/>
   <text class="fm" x="46" y="244.0" font-size="10" fill="#6f6a85" text-anchor="end">0</text>
-  <path d="M58.0 240 L58.0 194.4 L76.8 192.2 L95.6 198.7 L114.5 240.0 L133.3 240.0 L152.1 240.0 L170.9 231.3 L189.8 153.1 L208.6 231.3 L227.4 198.7 L246.2 105.4 L265.1 220.5 L283.9 164.0 L302.7 166.2 L321.5 222.6 L340.4 207.4 L359.2 200.9 L378.0 216.1 L396.8 240.0 L415.6 185.7 L434.5 240.0 L453.3 166.2 L472.1 196.6 L490.9 240.0 L509.8 231.3 L528.6 216.1 L547.4 190.1 L566.2 240.0 L585.1 240.0 L603.9 240.0 L622.7 240.0 L641.5 240.0 L660.4 240.0 L679.2 233.5 L698.0 213.9 L698.0 240 Z" fill="url(#activity-area)"/>
-  <path d="M58.0 194.4 L76.8 192.2 L95.6 198.7 L114.5 240.0 L133.3 240.0 L152.1 240.0 L170.9 231.3 L189.8 153.1 L208.6 231.3 L227.4 198.7 L246.2 105.4 L265.1 220.5 L283.9 164.0 L302.7 166.2 L321.5 222.6 L340.4 207.4 L359.2 200.9 L378.0 216.1 L396.8 240.0 L415.6 185.7 L434.5 240.0 L453.3 166.2 L472.1 196.6 L490.9 240.0 L509.8 231.3 L528.6 216.1 L547.4 190.1 L566.2 240.0 L585.1 240.0 L603.9 240.0 L622.7 240.0 L641.5 240.0 L660.4 240.0 L679.2 233.5 L698.0 213.9" fill="none" stroke="#4f69e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="58.0" cy="194.4" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="76.8" cy="192.2" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="95.6" cy="198.7" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="170.9" cy="231.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="189.8" cy="153.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="208.6" cy="231.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="227.4" cy="198.7" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="246.2" cy="105.4" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="265.1" cy="220.5" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="283.9" cy="164.0" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="302.7" cy="166.2" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="321.5" cy="222.6" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="340.4" cy="207.4" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="359.2" cy="200.9" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="378.0" cy="216.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="415.6" cy="185.7" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="453.3" cy="166.2" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="472.1" cy="196.6" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="509.8" cy="231.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="528.6" cy="216.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="547.4" cy="190.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="679.2" cy="233.5" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <circle cx="698.0" cy="213.9" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
-  <text class="fm" x="58.0" y="260" font-size="10" fill="#6f6a85" text-anchor="start">Nov 4</text>
-  <text class="fm" x="378.0" y="260" font-size="10" fill="#6f6a85" text-anchor="middle">Nov 21</text>
-  <text class="fm" x="698.0" y="260" font-size="10" fill="#6f6a85" text-anchor="end">Dec 8</text>
+  <path d="M58.0 240 L58.0 192.2 L76.8 198.7 L95.6 240.0 L114.5 240.0 L133.3 240.0 L152.1 231.3 L170.9 153.1 L189.8 231.3 L208.6 198.7 L227.4 105.4 L246.2 220.5 L265.1 164.0 L283.9 166.2 L302.7 222.6 L321.5 207.4 L340.4 200.9 L359.2 216.1 L378.0 240.0 L396.8 185.7 L415.6 240.0 L434.5 166.2 L453.3 196.6 L472.1 240.0 L490.9 231.3 L509.8 216.1 L528.6 190.1 L547.4 240.0 L566.2 240.0 L585.1 240.0 L603.9 240.0 L622.7 240.0 L641.5 240.0 L660.4 233.5 L679.2 155.3 L698.0 127.1 L698.0 240 Z" fill="url(#activity-area)"/>
+  <path d="M58.0 192.2 L76.8 198.7 L95.6 240.0 L114.5 240.0 L133.3 240.0 L152.1 231.3 L170.9 153.1 L189.8 231.3 L208.6 198.7 L227.4 105.4 L246.2 220.5 L265.1 164.0 L283.9 166.2 L302.7 222.6 L321.5 207.4 L340.4 200.9 L359.2 216.1 L378.0 240.0 L396.8 185.7 L415.6 240.0 L434.5 166.2 L453.3 196.6 L472.1 240.0 L490.9 231.3 L509.8 216.1 L528.6 190.1 L547.4 240.0 L566.2 240.0 L585.1 240.0 L603.9 240.0 L622.7 240.0 L641.5 240.0 L660.4 233.5 L679.2 155.3 L698.0 127.1" fill="none" stroke="#4f69e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="58.0" cy="192.2" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="76.8" cy="198.7" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="152.1" cy="231.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="170.9" cy="153.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="189.8" cy="231.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="208.6" cy="198.7" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="227.4" cy="105.4" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="246.2" cy="220.5" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="265.1" cy="164.0" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="283.9" cy="166.2" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="302.7" cy="222.6" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="321.5" cy="207.4" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="340.4" cy="200.9" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="359.2" cy="216.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="396.8" cy="185.7" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="434.5" cy="166.2" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="453.3" cy="196.6" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="490.9" cy="231.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="509.8" cy="216.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="528.6" cy="190.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="660.4" cy="233.5" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="679.2" cy="155.3" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <circle cx="698.0" cy="127.1" r="3.2" fill="#06b6d4" stroke="#030014" stroke-width="1.5"/>
+  <text class="fm" x="58.0" y="260" font-size="10" fill="#6f6a85" text-anchor="start">Nov 5</text>
+  <text class="fm" x="378.0" y="260" font-size="10" fill="#6f6a85" text-anchor="middle">Nov 22</text>
+  <text class="fm" x="698.0" y="260" font-size="10" fill="#6f6a85" text-anchor="end">Dec 9</text>
 
   <text class="fs" x="742" y="82" font-size="13" font-weight="600" fill="#f3eee4">Streaks and cadence</text>
   <g>
     <rect x="742" y="100" width="224" height="48" rx="8" fill="#f3eee4" fill-opacity="0.04" stroke="#2a2a3a"/>
     <rect x="742" y="110" width="3" height="28" rx="1.5" fill="#f59e0b"/>
-    <text class="fs" x="760" y="132" font-size="22" font-weight="700" fill="#f3eee4">2d</text>
+    <text class="fs" x="760" y="132" font-size="22" font-weight="700" fill="#f3eee4">3d</text>
     <text class="fm" x="823" y="129" font-size="10.5" fill="#a9a3bd">current streak</text>
   </g>
   <g>
@@ -79,7 +79,7 @@
   <g>
     <rect x="742" y="216" width="224" height="48" rx="8" fill="#f3eee4" fill-opacity="0.04" stroke="#2a2a3a"/>
     <rect x="742" y="226" width="3" height="28" rx="1.5" fill="#10b981"/>
-    <text class="fs" x="760" y="248" font-size="22" font-weight="700" fill="#f3eee4">134</text>
+    <text class="fs" x="760" y="248" font-size="22" font-weight="700" fill="#f3eee4">135</text>
     <text class="fm" x="823" y="245" font-size="10.5" fill="#a9a3bd">active days, 12 mo</text>
   </g>
   <text class="fm" x="34" y="284" font-size="10" fill="#6f6a85" opacity="0.8">Busiest day: 62 contributions on Nov 14, 2026 · includes profile-published private contributions</text>
