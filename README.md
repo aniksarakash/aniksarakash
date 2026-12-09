@@ -42,7 +42,7 @@ Since August 2024 I have worked at **Smart Printing Solutions**, a Ricoh partner
 
 **Systems and automation**
 
-- Recovered every virtual machine after two VMware ESXi failures, one of them after a power cut, using drive-level recovery, host repair and backups.
+- Recovered the urgent virtual machines after two VMware ESXi failures, one of them after a power cut, by copying them straight off the drives.
 - Built a scheduled PowerShell job that collects SQL Server, file share and SFTP backups into OneDrive for Business.
 
 </details>
